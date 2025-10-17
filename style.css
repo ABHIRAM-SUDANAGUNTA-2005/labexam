@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header, section, footer {
+  padding: 20px;
+  text-align: center;
+}
+
+.projects {
+  background-color: #f4f4f4;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 30%;
+  box-sizing: border-box;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .project {
+    width: 100%;
+  }
+}
